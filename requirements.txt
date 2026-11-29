@@ -1,6 +1,6 @@
 bottle
 docx
-docxtpl
+docform>=1.0
 jinja2
 uwsgi
 pyyaml
