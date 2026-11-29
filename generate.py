@@ -3,7 +3,7 @@ import json
 import os
 import sys
 
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 ENV_VARS_PREFIX = 'CIZI_PROBLEM'
 DEFAULT_TEMPLATE = 'zadost_o_uplatneni_opatreni_proti_necinnosti_spravniho_organu.docx'
