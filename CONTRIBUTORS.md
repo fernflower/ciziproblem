@@ -19,3 +19,6 @@
 
 * [Theo](https://www.patreon.com/theodorthegreathe)
   * Created a fillable PDF of the residence permit application form
+
+* [Kirill Shchetiniuk](https://spagetik.dev)
+  * Minor changes
