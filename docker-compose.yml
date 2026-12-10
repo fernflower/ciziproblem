@@ -1,7 +1,6 @@
-version: '3.7'
 services:
   web:
-    image: nginx:1.19-alpine
+    image: nginx:1.31.9-alpine
     volumes:
       - ./log/nginx:/var/log/nginx
       - ./templates:/etc/nginx/templates
@@ -20,6 +19,3 @@ services:
       - ./socket:/ciziproblem/socket
       - ./log/uwsgi:/var/log/uwsgi
       - ./data:/ciziproblem/data
-    environment:
-      TOKEN_GET: "$TOKEN_GET"
-      TOKEN_POST: "$TOKEN_POST"
